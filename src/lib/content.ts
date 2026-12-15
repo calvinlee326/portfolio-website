@@ -109,6 +109,18 @@ export const EXPERIENCE: Job[] = [
     ],
   },
   {
+    role: 'Freelance Web Developer',
+    company: 'Self-employed',
+    period: 'Nov 2026 – Present',
+    points: [
+      'Currently leading the end-to-end build of a marketing website for Resense Design, an award-winning interior design studio (ongoing project, pre-launch) — from client requirements and content architecture to launch preparation on Cloudflare Workers (static HTML/CSS/JavaScript, no build step).',
+      'Designed an extensible, data-driven project showcase and booking/consultation flow, so new portfolio work and pages can be added without restructuring the site.',
+      'Built the technical SEO and sharing foundation: sitemap, robots.txt, JSON-LD structured data, canonical URLs, and Open Graph/Twitter cards.',
+      'Drove mobile performance with measurable results: CLS 0.0016 (Lighthouse mobile), Chinese web fonts subsetted from 1.3–1.8 MB to 261 KB per page, project thumbnails cut from 21.2 MB to 12.6 MB, and a dedicated mobile hero video (3.61 MB → 1.09 MB).',
+      'Hardened delivery with a Content Security Policy and mobile-first responsive layouts verified down to 320 px screens.',
+    ],
+  },
+  {
     role: 'Web Developer (volunteer, part-time)',
     company: 'Incluvie',
     period: 'Jun 2026 – Sep 2026',
